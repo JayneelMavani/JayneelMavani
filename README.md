@@ -1,12 +1,12 @@
 # Hi 👋, I'm Jayneel Mavani
 
-## About Me
+<!-## About Me
 
 - 🔭 I'm currently working on **Aloysius Technologies**
 - 🌱 I'm currently learning **Web Development**
 - 📫 How to reach me: **jmavani1491@gmail.com**
 ---
-
+-!>
 ## 🤝 Connect with me
 
 <p align="left">
